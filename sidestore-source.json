@@ -1,0 +1,32 @@
+{
+  "name": "UltraSpec",
+  "identifier": "app.srg.ultrasonicspectrogram.source",
+  "subtitle": "Ultrasonic Spectrogram & Bat Detector",
+  "description": "Official automated builds for UltraSpec",
+  "apps": [
+    {
+      "name": "UltraSpec",
+      "bundleIdentifier": "app.srg.ultrasonicspectrogram",
+      "developerName": "SRG Lab",
+      "subtitle": "256/384 kHz Ultrasonic Spectrogram",
+      "localizedDescription": "Real-time ultrasonic spectrogram, synchronized camera co-recording, torch & symbolic bat call detection.",
+      "version": "1.1.53",
+      "versionDate": "2026-12-18T10:30:01Z",
+      "versionDescription": "Automated CI build #53 (032406d)",
+      "downloadURL": "https://github.com/ddaxai/echometer-releases/raw/main/EchoSpectrogram-unsigned.ipa",
+      "size": 6524872,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "1.1.53",
+          "buildVersion": "153",
+          "date": "2026-12-18T10:30:01Z",
+          "localizedDescription": "Automated CI build #53 (032406d)",
+          "downloadURL": "https://github.com/ddaxai/echometer-releases/raw/main/EchoSpectrogram-unsigned.ipa",
+          "size": 6524872,
+          "minOSVersion": "17.0"
+        }
+      ]
+    }
+  ]
+}
